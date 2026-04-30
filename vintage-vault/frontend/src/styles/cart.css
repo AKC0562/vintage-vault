@@ -1,0 +1,245 @@
+.cart-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.cart-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.cart-container h1 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  color: var(--color-dark);
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--color-secondary);
+}
+
+.empty-cart p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.continue-shopping {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.continue-shopping:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+.cart-content {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+}
+
+.cart-items-section {
+  background-color: var(--color-light);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.cart-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 50px;
+  gap: 15px;
+  padding: 15px;
+  border-bottom: 2px solid white;
+  font-weight: 600;
+  color: var(--color-dark);
+  text-align: center;
+}
+
+.cart-header span:first-child,
+.cart-header span:nth-child(2) {
+  text-align: left;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 50px;
+  gap: 15px;
+  padding: 15px;
+  background-color: white;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  align-items: center;
+}
+
+.item-product {
+  display: flex;
+  gap: 15px;
+}
+
+.item-product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+  color: var(--color-dark);
+}
+
+.item-brand {
+  margin: 0;
+  color: var(--color-secondary);
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.item-price,
+.item-total {
+  text-align: center;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.item-quantity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+}
+
+.item-quantity button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-primary);
+  padding: 5px 8px;
+}
+
+.item-quantity input {
+  width: 35px;
+  border: none;
+  text-align: center;
+  font-weight: 600;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.remove-btn:hover {
+  color: #c62828;
+}
+
+.cart-summary {
+  background-color: var(--color-light);
+  padding: 20px;
+  border-radius: 8px;
+  height: fit-content;
+  position: sticky;
+  top: 90px;
+}
+
+.cart-summary h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+  color: var(--color-secondary);
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-dark);
+  border-top: 2px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .cart-content {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-container {
+    padding: 15px;
+  }
+
+  .cart-header,
+  .cart-item {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-header span:not(:first-child),
+  .cart-item > * {
+    display: none;
+  }
+
+  .item-product {
+    display: flex !important;
+    width: 100%;
+  }
+
+  .remove-btn {
+    display: block !important;
+    text-align: right;
+  }
+}

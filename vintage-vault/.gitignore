@@ -1,0 +1,101 @@
+# .gitignore for SM Couture
+
+## Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+__pycache__/
+*.pyc
+
+## Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+## Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+.env
+.env.local
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+.sublime-project
+.sublime-workspace
+
+## Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+*.tgz
+
+## React
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+## OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+## Project Specific
+.vscode/
+.idea/
+*.bak
+*.tmp
+.cache/
+dist/
+
+## Environment files
+.env
+.env.*.local
+
+## Sensitive files
+*.key
+*.pem
+secrets/
+
+## Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+## Dependencies lock files (optional - for monorepo)
+# package-lock.json
+# yarn.lock

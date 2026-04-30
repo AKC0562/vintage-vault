@@ -1,0 +1,62 @@
+Folder Analysis Report: vintage-vault
+
+This is an analysis of the root project folder "vintage-vault" for the SM Couture application. The application is a full-stack e-commerce platform focusing on vintage and traditional Indian fashion.
+
+ROOT FOLDER: vintage-vault
+Description: The main project container that holds both the client-side (frontend) and server-side (backend) codebases.
+
+Root Files:
+- README.md: Contains comprehensive documentation, setup instructions, and an architectural summary.
+- .gitignore: Specifies files that Git should ignore.
+- QUICKSTART.md: Quick instructions for setting up and running the application.
+
+---
+
+SUBFOLDER: backend
+Description: Contains the Django-based REST API application, integrating with MongoDB, and handling business logic (payments, cart, products).
+
+Subfolders & Apps within /backend:
+- cart/: App responsible for handling the shopping cart logic.
+- orders/: App managing customer orders, items, and shipping.
+- payments/: App integrating payment gateways (e.g., Razorpay) and verifying transactions.
+- products/: App managing the products catalog, categories, and inventory.
+- users/: App managing user profiles, authentication, and accounts.
+- vintage_vault_backend (or sm_couture_backend): The core Django project configuration folder.
+  - settings.py: Master configuration for Django.
+  - urls.py: Main URL router for the backend.
+  - wsgi.py: WSGI entry point for serving the application.
+
+Key files within each backend app (/cart, /orders, /products, etc.):
+- models.py: Defines database schemas (MongoEngine/Django ORM).
+- views.py: Contains API endpoints and business logic.
+- urls.py: Maps API routes to specific views.
+- serializers.py: Converts data between JSON and Python objects.
+- admin.py: Registers models with the Django admin module.
+
+Other essential backend files:
+- manage.py: Command-line utility for interacting with the Django project.
+- requirements.txt: Python dependencies needed to start the server.
+- db.sqlite3: Local testing database instance.
+- .env: Stores environment variables like MongoDB keys and Secret Strings.
+
+---
+
+SUBFOLDER: frontend
+Description: Contains the React.js frontend interface styled with Tailwind CSS, utilizing Zustand for state management and Axios for REST calls.
+
+Key Subfolders within /frontend/src:
+- components/: Reusable UI pieces independent of routing (Navbar.jsx, Modal.jsx, ProductCard.jsx).
+- pages/: Full page views corresponding to route URLs (HomePage.jsx, CartPage.jsx, ProductDetailPage.jsx).
+- services/ & config/: Houses API wrappers utilizing Axios and configurations for endpoint URLs.
+- store/: Global state logic using Zustand (useStore.js).
+- styles/: Custom Vanilla CSS styling complementing Tailwind utility classes.
+
+Important frontend files:
+- package.json: Node.js manifest holding dependency lists and run scripts.
+- package-lock.json: Lockfile enforcing exact versions of installed packages.
+- tailwind.config.js: Configuration for the TailwindCSS framework to set custom design tokens (colors, fonts).
+- postcss.config.js: Settings for PostCSS.
+- public/index.html: The core HTML file where the React bundle is injected.
+- src/App.jsx: The React application root rendering paths and handling overarching layouts.
+- src/index.js: Attaches the React components to the physical DOM.
+- src/index.css / App.css: Main global stylesheets to import Tailwind base logic.
